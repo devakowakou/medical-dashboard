@@ -7,14 +7,9 @@ import {
   SidebarMenu,
   SidebarMenuButton,
   SidebarMenuItem,
-  SidebarMenuSub,
-  SidebarMenuSubButton,
-  SidebarMenuSubItem,
 } from '@/components/ui/sidebar';
 import { LogoIcon } from '@/components/icons/logo';
-import {
-  ChevronRight,
-} from 'lucide-react';
+import { ChevronRight } from 'lucide-react';
 import { OverviewIcon } from '../icons/overview-icon';
 import { DoctorsIcon } from '../icons/doctors-icon';
 import { PatientsIcon } from '../icons/patients-icon';
@@ -45,19 +40,10 @@ export function AppSidebar() {
               tooltip={{
                 children: 'Overview',
               }}
-              className="justify-between"
             >
-              <div className="flex items-center gap-2">
-                <OverviewIcon />
-                <span>Overview</span>
-              </div>
-              <ChevronRight className="size-4" />
+              <OverviewIcon />
+              <span>Overview</span>
             </SidebarMenuButton>
-            <SidebarMenuSub>
-              <SidebarMenuSubItem>
-                <SidebarMenuSubButton isActive>Appointments</SidebarMenuSubButton>
-              </SidebarMenuSubItem>
-            </SidebarMenuSub>
           </SidebarMenuItem>
           <SidebarMenuItem>
             <SidebarMenuButton
@@ -65,9 +51,13 @@ export function AppSidebar() {
                 children: 'Appointments',
               }}
               isActive
+              className="justify-between"
             >
-              <AppointmentsIcon />
-              <span>Appointments</span>
+              <div className="flex items-center gap-2">
+                <AppointmentsIcon />
+                <span>Appointments</span>
+              </div>
+              <ChevronRight className="size-4" />
             </SidebarMenuButton>
           </SidebarMenuItem>
           <SidebarMenuItem>

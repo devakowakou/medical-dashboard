@@ -26,37 +26,35 @@ export function GenderPieChart({ data }: GenderPieChartProps) {
   }, {} as ChartConfig);
 
   return (
-    <div className="flex h-full flex-col items-center">
+    <ChartContainer
+      config={chartConfig}
+      className="flex h-full flex-col items-center"
+    >
       <div className="flex-1 pb-0">
-        <ChartContainer
-          config={chartConfig}
-          className="mx-auto aspect-square max-h-[200px]"
-        >
-          <PieChart>
-            <ChartTooltip
-              cursor={false}
-              content={<ChartTooltipContent hideLabel />}
-            />
-            <Pie
-              data={data}
-              dataKey="count"
-              nameKey="gender"
-              innerRadius={50}
-              strokeWidth={2}
-              startAngle={90}
-              endAngle={450}
-            >
-              {data.map((entry, index) => (
-                <Cell key={`cell-${index}`} fill={entry.fill} />
-              ))}
-            </Pie>
-          </PieChart>
-        </ChartContainer>
+        <PieChart className="mx-auto aspect-square max-h-[200px]">
+          <ChartTooltip
+            cursor={false}
+            content={<ChartTooltipContent hideLabel />}
+          />
+          <Pie
+            data={data}
+            dataKey="count"
+            nameKey="gender"
+            innerRadius={50}
+            strokeWidth={2}
+            startAngle={90}
+            endAngle={450}
+          >
+            {data.map((entry, index) => (
+              <Cell key={`cell-${index}`} fill={entry.fill} />
+            ))}
+          </Pie>
+        </PieChart>
       </div>
-       <ChartLegend
-          content={<ChartLegendContent nameKey="gender" />}
-          className="pt-4"
-        />
-    </div>
+      <ChartLegend
+        content={<ChartLegendContent nameKey="gender" />}
+        className="pt-4"
+      />
+    </ChartContainer>
   );
 }

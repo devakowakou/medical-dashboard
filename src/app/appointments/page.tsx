@@ -1,14 +1,11 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-import {
-  ChevronRight,
-  Plus,
-} from 'lucide-react';
-import { AlgeriaMapIcon } from '@/components/icons/algeria-map-icon';
+import { ChevronRight, Plus, ZoomIn, ZoomOut } from 'lucide-react';
 import { LayoutGridIcon } from '@/components/icons/layout-grid-icon';
 import { MapPinIcon } from '@/components/icons/map-pin-icon';
+import AlgeriaMapChart from '@/components/dashboard/algeria-map-chart';
 
-export default function Home() {
+export default function AppointmentsPage() {
   return (
     <div className="flex flex-col gap-6">
       <div className="flex items-center justify-between">
@@ -69,18 +66,10 @@ export default function Home() {
         </div>
         <div className="relative lg:col-span-2">
           <Card className="h-full min-h-[400px] overflow-hidden">
-            <CardContent className="p-0">
-              <AlgeriaMapIcon className="h-full w-full object-cover" />
+            <CardContent className="h-full p-0">
+              <AlgeriaMapChart />
             </CardContent>
           </Card>
-          <div className="absolute bottom-4 right-4 flex flex-col gap-2">
-            <Button variant="outline" size="icon" className="h-8 w-8 bg-background">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="size-4"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
-            </Button>
-            <Button variant="outline" size="icon" className="h-8 w-8 bg-background">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="size-4"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
-            </Button>
-          </div>
         </div>
       </div>
     </div>

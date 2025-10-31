@@ -1,0 +1,246 @@
+
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Adrar", "iso_3166_2": "DZ-01" },
+      "geometry": { "type": "Point", "coordinates": [-0.293, 27.874] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Chlef", "iso_3166_2": "DZ-02" },
+      "geometry": { "type": "Point", "coordinates": [1.333, 36.167] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Laghouat", "iso_3166_2": "DZ-03" },
+      "geometry": { "type": "Point", "coordinates": [2.883, 33.8] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Oum El Bouaghi", "iso_3166_2": "DZ-04" },
+      "geometry": { "type": "Point", "coordinates": [7.114, 35.875] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Batna", "iso_3166_2": "DZ-05" },
+      "geometry": { "type": "Point", "coordinates": [6.176, 35.556] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Béjaïa", "iso_3166_2": "DZ-06" },
+      "geometry": { "type": "Point", "coordinates": [5.067, 36.75] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Biskra", "iso_3166_2": "DZ-07" },
+      "geometry": { "type": "Point", "coordinates": [5.728, 34.85] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Béchar", "iso_3166_2": "DZ-08" },
+      "geometry": { "type": "Point", "coordinates": [-2.217, 31.617] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Blida", "iso_3166_2": "DZ-09" },
+      "geometry": { "type": "Point", "coordinates": [2.828, 36.47] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Bouira", "iso_3166_2": "DZ-10" },
+      "geometry": { "type": "Point", "coordinates": [3.9, 36.375] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Tamanrasset", "iso_3166_2": "DZ-11" },
+      "geometry": { "type": "Point", "coordinates": [5.523, 22.785] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Tébessa", "iso_3166_2": "DZ-12" },
+      "geometry": { "type": "Point", "coordinates": [8.122, 35.404] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Tlemcen", "iso_3166_2": "DZ-13" },
+      "geometry": { "type": "Point", "coordinates": [-1.315, 34.878] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Tiaret", "iso_3166_2": "DZ-14" },
+      "geometry": { "type": "Point", "coordinates": [1.317, 35.367] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Tizi Ouzou", "iso_3166_2": "DZ-15" },
+      "geometry": { "type": "Point", "coordinates": [4.049, 36.712] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Algiers", "iso_3166_2": "DZ-16" },
+      "geometry": { "type": "Point", "coordinates": [3.05, 36.75] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Djelfa", "iso_3166_2": "DZ-17" },
+      "geometry": { "type": "Point", "coordinates": [3.263, 34.667] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Jijel", "iso_3166_2": "DZ-18" },
+      "geometry": { "type": "Point", "coordinates": [5.767, 36.817] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Sétif", "iso_3166_2": "DZ-19" },
+      "geometry": { "type": "Point", "coordinates": [5.4, 36.183] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Saïda", "iso_3166_2": "DZ-20" },
+      "geometry": { "type": "Point", "coordinates": [0.15, 34.833] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Skikda", "iso_3166_2": "DZ-21" },
+      "geometry": { "type": "Point", "coordinates": [6.9, 36.867] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Sidi Bel Abbès", "iso_3166_2": "DZ-22" },
+      "geometry": { "type": "Point", "coordinates": [-0.633, 35.183] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Annaba", "iso_3166_2": "DZ-23" },
+      "geometry": { "type": "Point", "coordinates": [7.767, 36.9] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Guelma", "iso_3166_2": "DZ-24" },
+      "geometry": { "type": "Point", "coordinates": [7.426, 36.462] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Constantine", "iso_3166_2": "DZ-25" },
+      "geometry": { "type": "Point", "coordinates": [6.617, 36.35] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Médéa", "iso_3166_2": "DZ-26" },
+      "geometry": { "type": "Point", "coordinates": [2.75, 36.267] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Mostaganem", "iso_3166_2": "DZ-27" },
+      "geometry": { "type": "Point", "coordinates": [0.083, 35.933] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "M'Sila", "iso_3166_2": "DZ-28" },
+      "geometry": { "type": "Point", "coordinates": [4.533, 35.7] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Mascara", "iso_3166_2": "DZ-29" },
+      "geometry": { "type": "Point", "coordinates": [0.14, 35.394] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Ouargla", "iso_3166_2": "DZ-30" },
+      "geometry": { "type": "Point", "coordinates": [5.325, 31.954] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Oran", "iso_3166_2": "DZ-31" },
+      "geometry": { "type": "Point", "coordinates": [-0.639, 35.691] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "El Bayadh", "iso_3166_2": "DZ-32" },
+      "geometry": { "type": "Point", "coordinates": [1.019, 33.68] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Illizi", "iso_3166_2": "DZ-33" },
+      "geometry": { "type": "Point", "coordinates": [8.467, 26.483] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Bordj Bou Arréridj", "iso_3166_2": "DZ-34" },
+      "geometry": { "type": "Point", "coordinates": [4.767, 36.067] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Boumerdès", "iso_3166_2": "DZ-35" },
+      "geometry": { "type": "Point", "coordinates": [3.476, 36.761] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "El Tarf", "iso_3166_2": "DZ-36" },
+      "geometry": { "type": "Point", "coordinates": [8.313, 36.767] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Tindouf", "iso_3166_2": "DZ-37" },
+      "geometry": { "type": "Point", "coordinates": [-8.145, 27.671] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Tissemsilt", "iso_3166_2": "DZ-38" },
+      "geometry": { "type": "Point", "coordinates": [1.81, 35.607] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "El Oued", "iso_3166_2": "DZ-39" },
+      "geometry": { "type": "Point", "coordinates": [6.863, 33.356] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Khenchela", "iso_3166_2": "DZ-40" },
+      "geometry": { "type": "Point", "coordinates": [7.142, 35.432] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Souk Ahras", "iso_3166_2": "DZ-41" },
+      "geometry": { "type": "Point", "coordinates": [7.95, 36.283] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Tipaza", "iso_3166_2": "DZ-42" },
+      "geometry": { "type": "Point", "coordinates": [2.45, 36.583] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Mila", "iso_3166_2": "DZ-43" },
+      "geometry": { "type": "Point", "coordinates": [6.264, 36.45] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Aïn Defla", "iso_3166_2": "DZ-44" },
+      "geometry": { "type": "Point", "coordinates": [1.967, 36.267] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Naâma", "iso_3166_2": "DZ-45" },
+      "geometry": { "type": "Point", "coordinates": [-0.317, 33.267] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Aïn Témouchent", "iso_3166_2": "DZ-46" },
+      "geometry": { "type": "Point", "coordinates": [-1.14, 35.3] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Ghardaïa", "iso_3166_2": "DZ-47" },
+      "geometry": { "type": "Point", "coordinates": [3.673, 32.491] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Relizane", "iso_3166_2": "DZ-48" },
+      "geometry": { "type": "Point", "coordinates": [0.55, 35.733] }
+    }
+  ]
+}

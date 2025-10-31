@@ -2,7 +2,7 @@
 
 import ReactECharts from 'echarts-for-react';
 import * as echarts from 'echarts';
-import algeriaGeoJson from '@/lib/algeria.geo.json';
+import algeriaGeoJson from '@/lib/all-wilayas.geojson';
 
 echarts.registerMap('DZ', algeriaGeoJson as any);
 

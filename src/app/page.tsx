@@ -1,87 +1,110 @@
-import { Button } from '@/components/ui/button';
-import { Card, CardContent } from '@/components/ui/card';
 import {
-  ChevronRight,
-  Plus,
-} from 'lucide-react';
-import { AlgeriaMapIcon } from '@/components/icons/algeria-map-icon';
-import { LayoutGridIcon } from '@/components/icons/layout-grid-icon';
-import { MapPinIcon } from '@/components/icons/map-pin-icon';
+  Card,
+  CardContent,
+  CardHeader,
+  CardTitle,
+} from '@/components/ui/card';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
+import { StatCard } from '@/components/dashboard/stat-card';
+import { GenderPieChart } from '@/components/dashboard/gender-pie-chart';
+import { DoctorIcon } from '@/components/icons/doctor-icon';
+import { PatientIcon } from '@/components/icons/patient-icon';
+import { ClinicIcon } from '@/components/icons/clinic-icon';
+import { SpecialtyIcon } from '@/components/icons/specialty-icon';
+import { GenderIcon } from '@/components/icons/gender-icon';
+import { AgeIcon } from '@/components/icons/age-icon';
+import { RegionIcon } from '@/components/icons/region-icon';
+import { SpecialtyIcon as SpecialtyTabIcon } from '@/components/icons/specialty-icon-2';
+import { stats, patientGenderData, doctorGenderData } from '@/lib/data';
 
-export default function Home() {
+export default function OverviewPage() {
   return (
-    <div className="flex flex-col gap-6">
-      <div className="flex items-center justify-between">
-        <div className="flex items-baseline gap-2">
-          <h1 className="text-2xl font-semibold">Appointments</h1>
-          <span className="text-muted-foreground">465</span>
-        </div>
-        <div className="flex items-center gap-2">
-          <Button variant="outline" size="icon" className="h-9 w-9">
-            <LayoutGridIcon className="size-4" />
-          </Button>
-          <Button variant="outline" size="icon" className="h-9 w-9">
-            <MapPinIcon className="size-4" />
-          </Button>
-          <Button className="h-9 gap-1">
-            <Plus className="size-4" />
-            <span>New</span>
-          </Button>
-        </div>
+    <div className="flex flex-col gap-8">
+      <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
+        <StatCard title="Doctors" value={stats.doctors.toString()} icon={<DoctorIcon className="size-8 text-blue-500" />} />
+        <StatCard title="Patients" value={stats.patients.toString()} icon={<PatientIcon className="size-8 text-green-500" />} />
+        <StatCard title="Clinics" value={stats.clinics.toString()} icon={<ClinicIcon className="size-8 text-yellow-500" />} />
+        <StatCard title="Specialties" value={stats.specialties.toString()} icon={<SpecialtyIcon className="size-8 text-purple-500" />} />
       </div>
-      <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
-        <div className="flex flex-col gap-6 rounded-lg border bg-card p-6 text-card-foreground shadow-sm">
-          <div className="flex items-center justify-between">
-            <h2 className="text-xl font-medium">Algiers</h2>
-            <ChevronRight className="size-5 text-muted-foreground" />
-          </div>
-          <div>
-            <p className="text-5xl font-bold">36%</p>
-          </div>
-          <div className="flex flex-col gap-2 text-sm">
-            <p>
-              Appointments : <span className="font-semibold text-blue-500">300</span>
-            </p>
-            <p>
-              Done : <span className="font-semibold text-green-500">230</span>
-            </p>
-            <p>
-              Canceled : <span className="font-semibold text-red-500">70</span>
-            </p>
-            <p>
-              Missed : <span className="font-semibold">-</span>
-            </p>
-          </div>
-          <div>
-            <h3 className="mb-3 font-medium">Top Specialities :</h3>
-            <div className="flex flex-col gap-2">
-              <a href="#" className="text-sm text-sky-500 hover:underline">
-                Dental Care
-              </a>
-              <a href="#" className="text-sm text-sky-500 hover:underline">
-                Dermatology
-              </a>
-              <a href="#" className="text-sm text-sky-500 hover:underline">
-                Cardiology
-              </a>
-            </div>
-          </div>
-        </div>
-        <div className="relative lg:col-span-2">
-          <Card className="h-full min-h-[400px] overflow-hidden">
-            <CardContent className="p-0">
-              <AlgeriaMapIcon className="h-full w-full object-cover" />
-            </CardContent>
-          </Card>
-          <div className="absolute bottom-4 right-4 flex flex-col gap-2">
-            <Button variant="outline" size="icon" className="h-8 w-8 bg-background">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="size-4"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
-            </Button>
-            <Button variant="outline" size="icon" className="h-8 w-8 bg-background">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="size-4"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
-            </Button>
-          </div>
-        </div>
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
+        <Card>
+          <CardHeader>
+            <CardTitle>Patient's Gender</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <Tabs defaultValue="gender">
+              <TabsList>
+                <TabsTrigger value="gender" className="gap-2 data-[state=active]:bg-blue-100 data-[state=active]:text-blue-600">
+                  <GenderIcon className="size-4" />
+                  Gender
+                </TabsTrigger>
+                <TabsTrigger value="age" className="gap-2 data-[state=active]:bg-blue-100 data-[state=active]:text-blue-600">
+                  <AgeIcon className="size-4" />
+                  Age
+                </TabsTrigger>
+                <TabsTrigger value="region" className="gap-2 data-[state=active]:bg-blue-100 data-[state=active]:text-blue-600">
+                  <RegionIcon className="size-4" />
+                  Region
+                </TabsTrigger>
+                <TabsTrigger value="specialty" className="gap-2 data-[state=active]:bg-blue-100 data-[state=active]:text-blue-600">
+                  <SpecialtyTabIcon className="size-4" />
+                  Specialty
+                </TabsTrigger>
+              </TabsList>
+              <TabsContent value="gender">
+                <GenderPieChart data={patientGenderData} />
+              </TabsContent>
+              <TabsContent value="age">
+                 <GenderPieChart data={patientGenderData} />
+              </TabsContent>
+              <TabsContent value="region">
+                 <GenderPieChart data={patientGenderData} />
+              </TabsContent>
+              <TabsContent value="specialty">
+                 <GenderPieChart data={patientGenderData} />
+              </TabsContent>
+            </Tabs>
+          </CardContent>
+        </Card>
+        <Card>
+          <CardHeader>
+            <CardTitle>Doctor's Gender</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <Tabs defaultValue="gender">
+              <TabsList>
+                 <TabsTrigger value="gender" className="gap-2 data-[state=active]:bg-blue-100 data-[state=active]:text-blue-600">
+                  <GenderIcon className="size-4" />
+                  Gender
+                </TabsTrigger>
+                <TabsTrigger value="age" className="gap-2 data-[state=active]:bg-blue-100 data-[state=active]:text-blue-600">
+                  <AgeIcon className="size-4" />
+                  Age
+                </TabsTrigger>
+                <TabsTrigger value="region" className="gap-2 data-[state=active]:bg-blue-100 data-[state=active]:text-blue-600">
+                  <RegionIcon className="size-4" />
+                  Region
+                </TabsTrigger>
+                <TabsTrigger value="specialty" className="gap-2 data-[state=active]:bg-blue-100 data-[state=active]:text-blue-600">
+                  <SpecialtyTabIcon className="size-4" />
+                  Specialty
+                </TabsTrigger>
+              </TabsList>
+              <TabsContent value="gender">
+                <GenderPieChart data={doctorGenderData} />
+              </TabsContent>
+               <TabsContent value="age">
+                <GenderPieChart data={doctorGenderData} />
+              </TabsContent>
+               <TabsContent value="region">
+                <GenderPieChart data={doctorGenderData} />
+              </TabsContent>
+               <TabsContent value="specialty">
+                <GenderPieChart data={doctorGenderData} />
+              </TabsContent>
+            </Tabs>
+          </CardContent>
+        </Card>
       </div>
     </div>
   );

@@ -40,12 +40,12 @@ export function AppSidebar() {
       <SidebarContent>
         <SidebarMenu>
           <SidebarMenuItem>
-            <Link href="/overview" passHref>
+            <Link href="/" passHref>
               <SidebarMenuButton
                 tooltip={{
                   children: 'Overview',
                 }}
-                isActive={pathname === '/overview'}
+                isActive={pathname === '/'}
               >
                 <OverviewIcon />
                 <span>Overview</span>
@@ -53,12 +53,12 @@ export function AppSidebar() {
             </Link>
           </SidebarMenuItem>
           <SidebarMenuItem>
-            <Link href="/" passHref>
+            <Link href="/appointments" passHref>
               <SidebarMenuButton
                 tooltip={{
                   children: 'Appointments',
                 }}
-                isActive={pathname === '/'}
+                isActive={pathname === '/appointments'}
                 className="justify-between"
               >
                 <div className="flex items-center gap-2">

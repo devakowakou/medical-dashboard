@@ -30,7 +30,7 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  webpack: (config, options) => {
+  webpack: (config, { isServer }) => {
     config.module.rules.push({
       test: /\.geojson$/,
       use: ['json-loader'],

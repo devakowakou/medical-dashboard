@@ -21,8 +21,12 @@ import { PaymentsIcon } from '../icons/payments-icon';
 import { AppointmentsIcon } from '../icons/appointments-icon';
 import { PlansIcon } from '../icons/plans-icon';
 import { PushNotificationsIcon } from '../icons/push-notifications-icon';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 
 export function AppSidebar() {
+  const pathname = usePathname();
+
   return (
     <Sidebar>
       <SidebarHeader>
@@ -36,29 +40,34 @@ export function AppSidebar() {
       <SidebarContent>
         <SidebarMenu>
           <SidebarMenuItem>
-            <SidebarMenuButton
-              tooltip={{
-                children: 'Overview',
-              }}
-            >
-              <OverviewIcon />
-              <span>Overview</span>
-            </SidebarMenuButton>
+            <Link href="/overview" passHref>
+              <SidebarMenuButton
+                tooltip={{
+                  children: 'Overview',
+                }}
+                isActive={pathname === '/overview'}
+              >
+                <OverviewIcon />
+                <span>Overview</span>
+              </SidebarMenuButton>
+            </Link>
           </SidebarMenuItem>
           <SidebarMenuItem>
-            <SidebarMenuButton
-              tooltip={{
-                children: 'Appointments',
-              }}
-              isActive
-              className="justify-between"
-            >
-              <div className="flex items-center gap-2">
-                <AppointmentsIcon />
-                <span>Appointments</span>
-              </div>
-              <ChevronRight className="size-4" />
-            </SidebarMenuButton>
+            <Link href="/" passHref>
+              <SidebarMenuButton
+                tooltip={{
+                  children: 'Appointments',
+                }}
+                isActive={pathname === '/'}
+                className="justify-between"
+              >
+                <div className="flex items-center gap-2">
+                  <AppointmentsIcon />
+                  <span>Appointments</span>
+                </div>
+                <ChevronRight className="size-4" />
+              </SidebarMenuButton>
+            </Link>
           </SidebarMenuItem>
           <SidebarMenuItem>
             <SidebarMenuButton

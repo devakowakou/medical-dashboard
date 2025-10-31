@@ -4,7 +4,6 @@ import { SidebarProvider } from '@/components/ui/sidebar';
 import { Toaster } from '@/components/ui/toaster';
 import { AppSidebar } from '@/components/dashboard/app-sidebar';
 import { DashboardHeader } from '@/components/dashboard/header';
-import { SidebarInset } from '@/components/ui/sidebar';
 
 export const metadata: Metadata = {
   title: 'HealthView Dashboard',

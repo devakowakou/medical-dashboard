@@ -11,7 +11,7 @@ export default {
     extend: {
       fontFamily: {
         body: ['"Google Sans Flex"', 'sans-serif'],
-        headline: ['Poppins', 'sans-serif'],
+        headline: ['"Google Sans Flex"', 'sans-serif'],
         code: ['monospace'],
       },
       colors: {

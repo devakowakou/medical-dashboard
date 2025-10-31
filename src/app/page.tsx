@@ -1,9 +1,14 @@
 import { StatCard } from '@/components/dashboard/stat-card';
 import { doctorGenderData, patientGenderData, stats } from '@/lib/data';
 import { GenderPieChart } from '@/components/dashboard/gender-pie-chart';
-import { Stethoscope, Users, Hospital, PlusSquare, Globe, HeartPulse, Microscope } from 'lucide-react';
+import { Users, Globe, HeartPulse } from 'lucide-react';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { StethoscopeIcon } from '@/components/icons/stethoscope-icon';
+import { HospitalIcon } from '@/components/icons/hospital-icon';
+import { PlusSquareIcon } from '@/components/icons/plus-square-icon';
+import { UsersIcon } from 'lucide-react';
+import { Microscope } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -13,7 +18,7 @@ export default function Home() {
         value={stats.doctors.toLocaleString()}
         icon={
           <div className="rounded-md bg-blue-100 p-2">
-            <Stethoscope className="size-5 text-blue-600" />
+            <StethoscopeIcon className="size-5 text-blue-600" />
           </div>
         }
       />
@@ -22,7 +27,7 @@ export default function Home() {
         value={stats.patients.toLocaleString()}
         icon={
           <div className="rounded-md bg-sky-100 p-2">
-            <Users className="size-5 text-sky-600" />
+            <UsersIcon className="size-5 text-sky-600" />
           </div>
         }
       />
@@ -31,7 +36,7 @@ export default function Home() {
         value={stats.clinics.toLocaleString()}
         icon={
           <div className="rounded-md bg-yellow-100 p-2">
-            <Hospital className="size-5 text-yellow-600" />
+            <HospitalIcon className="size-5 text-yellow-600" />
           </div>
         }
       />
@@ -40,7 +45,7 @@ export default function Home() {
         value={stats.specialties.toLocaleString()}
         icon={
           <div className="rounded-md bg-green-100 p-2">
-            <PlusSquare className="size-5 text-green-600" />
+            <PlusSquareIcon className="size-5 text-green-600" />
           </div>
         }
       />

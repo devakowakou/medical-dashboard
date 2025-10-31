@@ -10,7 +10,7 @@ import {
 } from '@/components/ui/sidebar';
 import { LogoIcon } from '@/components/icons/logo';
 import {
-  LayoutDashboard,
+  Gauge,
   Users,
   MessageSquare,
   Bookmark,
@@ -26,7 +26,7 @@ export function AppSidebar() {
     <Sidebar>
       <SidebarHeader>
         <div className="flex items-center gap-2">
-          <LogoIcon className="size-8 text-primary" />
+          <LogoIcon className="size-8 text-sidebar-foreground" />
           <h2 className="text-xl font-semibold font-headline text-sidebar-foreground">
             dashboard
           </h2>
@@ -43,7 +43,7 @@ export function AppSidebar() {
               className="justify-between"
             >
               <div className="flex items-center gap-2">
-                <LayoutDashboard />
+                <Gauge />
                 <span>Overview</span>
               </div>
               <ChevronRight className="size-4" />

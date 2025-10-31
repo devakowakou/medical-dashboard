@@ -12,6 +12,7 @@ export function LogoIcon(props: React.SVGProps<SVGSVGElement>) {
     >
       <circle cx="12" cy="12" r="10" />
       <circle cx="12" cy="12" r="4" />
+      <path d="M12 12m-2 0a2 2 0 1 0 4 0a2 2 0 1 0-4 0" fill="currentColor" />
     </svg>
   );
 }

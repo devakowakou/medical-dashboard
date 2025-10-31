@@ -1,10 +1,9 @@
 'use client';
 
 import * as React from 'react';
-import { Pie, PieChart, Cell, Legend, Tooltip } from 'recharts';
+import { Pie, PieChart, Cell } from 'recharts';
 import {
   ChartContainer,
-  ChartTooltipContent,
   ChartLegend,
   ChartLegendContent,
 } from '@/components/ui/chart';
@@ -27,34 +26,34 @@ export function GenderPieChart({ data }: GenderPieChartProps) {
   );
 
   return (
-    <ChartContainer
-      config={chartConfig}
-      className="flex h-full flex-col items-center"
-    >
-      <PieChart width={400} height={250}>
-        <Tooltip
-          cursor={false}
-          content={<ChartTooltipContent hideLabel nameKey="gender" />}
-        />
-        <Pie
-          data={data}
-          dataKey="count"
-          nameKey="gender"
-          innerRadius={60}
-          outerRadius={80}
-          strokeWidth={2}
-          startAngle={90}
-          endAngle={450}
-        >
-          {data.map((entry, index) => (
-            <Cell key={`cell-${index}`} fill={entry.fill} />
-          ))}
-        </Pie>
+    <div className="flex flex-col items-center">
+      <ChartContainer
+        config={chartConfig}
+        className="flex h-full min-h-[200px] w-full flex-col items-center justify-center p-0"
+      >
+        <PieChart width={200} height={200}>
+          <Pie
+            data={data}
+            dataKey="count"
+            nameKey="gender"
+            innerRadius={0}
+            outerRadius={80}
+            strokeWidth={2}
+            startAngle={90}
+            endAngle={450}
+          >
+            {data.map((entry, index) => (
+              <Cell key={`cell-${index}`} fill={entry.fill} />
+            ))}
+          </Pie>
+        </PieChart>
+      </ChartContainer>
+      <ChartContainer config={chartConfig} className="w-full">
         <ChartLegend
-          content={<ChartLegendContent nameKey="gender" />}
-          className="pt-4"
+          content={<ChartLegendContent nameKey="gender" className="!justify-center" />}
+          className="-mt-4"
         />
-      </PieChart>
-    </ChartContainer>
+      </ChartContainer>
+    </div>
   );
 }

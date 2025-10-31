@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-import { ChevronRight, Plus, ZoomIn, ZoomOut } from 'lucide-react';
+import { ChevronRight, Plus } from 'lucide-react';
 import { LayoutGridIcon } from '@/components/icons/layout-grid-icon';
 import { MapPinIcon } from '@/components/icons/map-pin-icon';
 import AlgeriaMapChart from '@/components/dashboard/algeria-map-chart';

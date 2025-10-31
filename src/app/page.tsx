@@ -1,14 +1,17 @@
 import { StatCard } from '@/components/dashboard/stat-card';
 import { doctorGenderData, patientGenderData, stats } from '@/lib/data';
 import { GenderPieChart } from '@/components/dashboard/gender-pie-chart';
-import { Users, Globe, HeartPulse } from 'lucide-react';
+import { HeartPulse, Globe } from 'lucide-react';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { StethoscopeIcon } from '@/components/icons/stethoscope-icon';
-import { HospitalIcon } from '@/components/icons/hospital-icon';
-import { PlusSquareIcon } from '@/components/icons/plus-square-icon';
-import { UsersIcon } from 'lucide-react';
-import { Microscope } from 'lucide-react';
+import { DoctorIcon } from '@/components/icons/doctor-icon';
+import { PatientIcon } from '@/components/icons/patient-icon';
+import { ClinicIcon } from '@/components/icons/clinic-icon';
+import { SpecialtyIcon } from '@/components/icons/specialty-icon';
+import { GenderIcon } from '@/components/icons/gender-icon';
+import { AgeIcon } from '@/components/icons/age-icon';
+import { RegionIcon } from '@/components/icons/region-icon';
+import { SpecialtyIcon as SpecialtyTabIcon } from '@/components/icons/specialty-icon-2';
 
 export default function Home() {
   return (
@@ -18,7 +21,7 @@ export default function Home() {
         value={stats.doctors.toLocaleString()}
         icon={
           <div className="rounded-md bg-blue-100 p-2">
-            <StethoscopeIcon className="size-5 text-blue-600" />
+            <DoctorIcon className="size-5 text-blue-600" />
           </div>
         }
       />
@@ -27,7 +30,7 @@ export default function Home() {
         value={stats.patients.toLocaleString()}
         icon={
           <div className="rounded-md bg-sky-100 p-2">
-            <UsersIcon className="size-5 text-sky-600" />
+            <PatientIcon className="size-5 text-sky-600" />
           </div>
         }
       />
@@ -36,7 +39,7 @@ export default function Home() {
         value={stats.clinics.toLocaleString()}
         icon={
           <div className="rounded-md bg-yellow-100 p-2">
-            <HospitalIcon className="size-5 text-yellow-600" />
+            <ClinicIcon className="size-5 text-yellow-600" />
           </div>
         }
       />
@@ -45,7 +48,7 @@ export default function Home() {
         value={stats.specialties.toLocaleString()}
         icon={
           <div className="rounded-md bg-green-100 p-2">
-            <PlusSquareIcon className="size-5 text-green-600" />
+            <SpecialtyIcon className="size-5 text-green-600" />
           </div>
         }
       />
@@ -59,13 +62,13 @@ export default function Home() {
             <Tabs defaultValue="gender" className="data-[state=active]:text-primary">
               <TabsList>
                 <TabsTrigger value="gender">
-                  <Users className="mr-2 size-4" /> Gender
+                  <GenderIcon className="mr-2 size-4" /> Gender
                 </TabsTrigger>
                 <TabsTrigger value="age">
-                  <HeartPulse className="mr-2 size-4" /> Age
+                  <AgeIcon className="mr-2 size-4" /> Age
                 </TabsTrigger>
                 <TabsTrigger value="region">
-                  <Globe className="mr-2 size-4" /> Region
+                  <RegionIcon className="mr-2 size-4" /> Region
                 </TabsTrigger>
               </TabsList>
               <TabsContent value="gender">
@@ -91,13 +94,13 @@ export default function Home() {
             <Tabs defaultValue="gender" className="data-[state=active]:text-primary">
               <TabsList>
                 <TabsTrigger value="gender">
-                  <Users className="mr-2 size-4" /> Gender
+                  <GenderIcon className="mr-2 size-4" /> Gender
                 </TabsTrigger>
                 <TabsTrigger value="region">
-                  <Globe className="mr-2 size-4" /> Region
+                  <RegionIcon className="mr-2 size-4" /> Region
                 </TabsTrigger>
                 <TabsTrigger value="specialty">
-                  <Microscope className="mr-2 size-4" /> Specialty
+                  <SpecialtyTabIcon className="mr-2 size-4" /> Specialty
                 </TabsTrigger>
               </TabsList>
               <TabsContent value="gender">

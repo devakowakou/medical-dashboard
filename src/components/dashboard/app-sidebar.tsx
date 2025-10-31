@@ -10,16 +10,16 @@ import {
 } from '@/components/ui/sidebar';
 import { LogoIcon } from '@/components/icons/logo';
 import {
-  Gauge,
-  Users,
-  MessageSquare,
-  Bookmark,
-  Globe,
-  UsersRound,
-  CreditCard,
   ChevronRight,
 } from 'lucide-react';
-import { StethoscopeIcon } from '@/components/icons/stethoscope-icon';
+import { OverviewIcon } from '../icons/overview-icon';
+import { DoctorsIcon } from '../icons/doctors-icon';
+import { PatientsIcon } from '../icons/patients-icon';
+import { MessagesIcon } from '../icons/messages-icon';
+import { SpecialtiesIcon } from '../icons/specialties-icon';
+import { CountriesIcon } from '../icons/countries-icon';
+import { UsersRolesIcon } from '../icons/users-roles-icon';
+import { PaymentsIcon } from '../icons/payments-icon';
 
 export function AppSidebar() {
   return (
@@ -43,7 +43,7 @@ export function AppSidebar() {
               className="justify-between"
             >
               <div className="flex items-center gap-2">
-                <Gauge />
+                <OverviewIcon />
                 <span>Overview</span>
               </div>
               <ChevronRight className="size-4" />
@@ -55,7 +55,7 @@ export function AppSidebar() {
                 children: 'Doctors',
               }}
             >
-              <StethoscopeIcon />
+              <DoctorsIcon />
               <span>Doctors</span>
             </SidebarMenuButton>
           </SidebarMenuItem>
@@ -65,7 +65,7 @@ export function AppSidebar() {
                 children: 'Patients',
               }}
             >
-              <Users />
+              <PatientsIcon />
               <span>Patients</span>
             </SidebarMenuButton>
           </SidebarMenuItem>
@@ -75,7 +75,7 @@ export function AppSidebar() {
                 children: 'Messages',
               }}
             >
-              <MessageSquare />
+              <MessagesIcon />
               <span>Messages</span>
             </SidebarMenuButton>
           </SidebarMenuItem>
@@ -85,7 +85,7 @@ export function AppSidebar() {
                 children: 'Specialties',
               }}
             >
-              <Bookmark />
+              <SpecialtiesIcon />
               <span>Specialties</span>
             </SidebarMenuButton>
           </SidebarMenuItem>
@@ -95,7 +95,7 @@ export function AppSidebar() {
                 children: 'Countries',
               }}
             >
-              <Globe />
+              <CountriesIcon />
               <span>Countries</span>
             </SidebarMenuButton>
           </SidebarMenuItem>
@@ -105,7 +105,7 @@ export function AppSidebar() {
                 children: 'Users & Roles',
               }}
             >
-              <UsersRound />
+              <UsersRolesIcon />
               <span>Users & Roles</span>
             </SidebarMenuButton>
           </SidebarMenuItem>
@@ -115,7 +115,7 @@ export function AppSidebar() {
                 children: 'Payments',
               }}
             >
-              <CreditCard />
+              <PaymentsIcon />
               <span>Payments</span>
             </SidebarMenuButton>
           </SidebarMenuItem>

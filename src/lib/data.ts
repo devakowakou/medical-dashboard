@@ -7,10 +7,10 @@ export const stats = {
 
 export const patientGenderData = [
   { gender: 'Male', count: 1890, fill: '#3b82f6' },
-  { gender: 'Female', count: 1566, fill: '#ef4444' },
+  { gender: 'Female', count: 1566, fill: '#f43f5e' },
 ];
 
 export const doctorGenderData = [
   { gender: 'Male', count: 82, fill: '#3b82f6' },
-  { gender: 'Female', count: 42, fill: '#ef4444' },
+  { gender: 'Female', count: 42, fill: '#f43f5e' },
 ];

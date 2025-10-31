@@ -56,7 +56,7 @@ export default function Home() {
             <CardTitle>Patients</CardTitle>
           </CardHeader>
           <CardContent>
-            <Tabs defaultValue="gender">
+            <Tabs defaultValue="gender" className="data-[state=active]:text-primary">
               <TabsList>
                 <TabsTrigger value="gender">
                   <Users className="mr-2 size-4" /> Gender
@@ -72,14 +72,10 @@ export default function Home() {
                 <GenderPieChart data={patientGenderData} />
               </TabsContent>
               <TabsContent value="age">
-                <div className="flex h-64 items-center justify-center">
-                  <p>Age distribution chart coming soon.</p>
-                </div>
+                <GenderPieChart data={patientGenderData} />
               </TabsContent>
               <TabsContent value="region">
-                <div className="flex h-64 items-center justify-center">
-                  <p>Patient by region chart coming soon.</p>
-                </div>
+                <GenderPieChart data={patientGenderData} />
               </TabsContent>
             </Tabs>
           </CardContent>
@@ -92,7 +88,7 @@ export default function Home() {
             <CardTitle>Doctors</CardTitle>
           </CardHeader>
           <CardContent>
-            <Tabs defaultValue="gender">
+            <Tabs defaultValue="gender" className="data-[state=active]:text-primary">
               <TabsList>
                 <TabsTrigger value="gender">
                   <Users className="mr-2 size-4" /> Gender
@@ -108,14 +104,10 @@ export default function Home() {
                 <GenderPieChart data={doctorGenderData} />
               </TabsContent>
               <TabsContent value="region">
-                <div className="flex h-64 items-center justify-center">
-                  <p>Doctor by region chart coming soon.</p>
-                </div>
+                <GenderPieChart data={doctorGenderData} />
               </TabsContent>
               <TabsContent value="specialty">
-                <div className="flex h-64 items-center justify-center">
-                  <p>Doctor by specialty chart coming soon.</p>
-                </div>
+                <GenderPieChart data={doctorGenderData} />
               </TabsContent>
             </Tabs>
           </CardContent>

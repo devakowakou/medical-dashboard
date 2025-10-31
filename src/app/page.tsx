@@ -55,13 +55,13 @@ export default function Home() {
           <div>
             <h3 className="mb-3 font-medium">Top Specialities :</h3>
             <div className="flex flex-col gap-2">
-              <a href="#" className="text-sm text-blue-500 hover:underline">
+              <a href="#" className="text-sm text-sky-500 hover:underline">
                 Dental Care
               </a>
-              <a href="#" className="text-sm text-blue-500 hover:underline">
+              <a href="#" className="text-sm text-sky-500 hover:underline">
                 Dermatology
               </a>
-              <a href="#" className="text-sm text-blue-500 hover:underline">
+              <a href="#" className="text-sm text-sky-500 hover:underline">
                 Cardiology
               </a>
             </div>

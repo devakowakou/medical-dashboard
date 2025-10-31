@@ -10,13 +10,6 @@ import {
   ChartLegend,
   ChartLegendContent,
 } from '@/components/ui/chart';
-import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from '@/components/ui/card';
 
 interface GenderPieChartProps {
   data: {
@@ -24,10 +17,9 @@ interface GenderPieChartProps {
     count: number;
     fill: string;
   }[];
-  title: string;
 }
 
-export function GenderPieChart({ data, title }: GenderPieChartProps) {
+export function GenderPieChart({ data }: GenderPieChartProps) {
   const chartConfig = data.reduce((acc, item) => {
     acc[item.gender] = { label: item.gender, color: item.fill };
     return acc;
@@ -36,12 +28,8 @@ export function GenderPieChart({ data, title }: GenderPieChartProps) {
   const total = React.useMemo(() => data.reduce((acc, curr) => acc + curr.count, 0), [data]);
 
   return (
-    <Card className="flex h-full flex-col">
-      <CardHeader>
-        <CardTitle className="font-headline">{title}</CardTitle>
-        <CardDescription>Total: {total.toLocaleString()}</CardDescription>
-      </CardHeader>
-      <CardContent className="flex flex-1 items-center justify-center pb-0">
+    <div className="flex h-full flex-col">
+      <div className="flex-1 pb-0">
         <ChartContainer
           config={chartConfig}
           className="mx-auto aspect-square max-h-[250px]"
@@ -56,7 +44,9 @@ export function GenderPieChart({ data, title }: GenderPieChartProps) {
               dataKey="count"
               nameKey="gender"
               innerRadius={60}
-              strokeWidth={5}
+              strokeWidth={2}
+              startAngle={90}
+              endAngle={450}
             >
               {data.map((entry, index) => (
                 <Cell key={`cell-${index}`} fill={entry.fill} />
@@ -68,7 +58,7 @@ export function GenderPieChart({ data, title }: GenderPieChartProps) {
             />
           </PieChart>
         </ChartContainer>
-      </CardContent>
-    </Card>
+      </div>
+    </div>
   );
 }

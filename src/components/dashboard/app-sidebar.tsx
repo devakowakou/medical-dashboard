@@ -18,8 +18,9 @@ import {
   UsersRound,
   CreditCard,
   ChevronRight,
+  Stethoscope,
+  Hospital
 } from 'lucide-react';
-import { StethoscopeIcon } from '@/components/icons/stethoscope-icon';
 
 export function AppSidebar() {
   return (
@@ -55,7 +56,7 @@ export function AppSidebar() {
                 children: 'Doctors',
               }}
             >
-              <StethoscopeIcon className="size-5" />
+              <Stethoscope />
               <span>Doctors</span>
             </SidebarMenuButton>
           </SidebarMenuItem>

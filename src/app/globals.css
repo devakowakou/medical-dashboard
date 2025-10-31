@@ -8,7 +8,7 @@ body {
 
 @layer base {
   :root {
-    --background: 240 5% 96.1%;
+    --background: 240 5.3% 96.1%;
     --foreground: 240 10% 3.9%;
     --card: 0 0% 100%;
     --card-foreground: 240 10% 3.9%;
@@ -27,14 +27,14 @@ body {
     --border: 240 5.9% 90%;
     --input: 240 5.9% 90%;
     --ring: 217 91% 60%;
-    --chart-1: 217 91% 60%;
-    --chart-2: 0 84% 60%;
+    --chart-1: 205 90% 61%;
+    --chart-2: 0 91% 63%;
     --chart-3: 0 0% 75%;
     --chart-4: 43 74% 66%;
     --chart-5: 27 87% 67%;
     --radius: 0.5rem;
 
-    --sidebar-background: 222 47% 11%;
+    --sidebar-background: 224 47% 17%;
     --sidebar-foreground: 0 0% 98%;
     --sidebar-primary: 0 0% 98%;
     --sidebar-primary-foreground: 222 47% 11%;
@@ -69,7 +69,7 @@ body {
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
 
-    --sidebar-background: 222 47% 11%;
+    --sidebar-background: 224 47% 17%;
     --sidebar-foreground: 0 0% 98%;
     --sidebar-primary: 0 0% 98%;
     --sidebar-primary-foreground: 222 47% 11%;

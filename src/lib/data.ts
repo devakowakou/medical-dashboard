@@ -6,11 +6,11 @@ export const stats = {
 };
 
 export const patientGenderData = [
-  { gender: 'Male', count: 1890, fill: 'hsl(var(--chart-2))' },
-  { gender: 'Female', count: 1566, fill: 'hsl(var(--chart-1))' },
+  { gender: 'Male', count: 1890, fill: 'hsl(var(--chart-1))' },
+  { gender: 'Female', count: 1566, fill: 'hsl(var(--chart-2))' },
 ];
 
 export const doctorGenderData = [
-  { gender: 'Male', count: 82, fill: 'hsl(var(--chart-2))' },
-  { gender: 'Female', count: 42, fill: 'hsl(var(--chart-1))' },
+  { gender: 'Male', count: 82, fill: 'hsl(var(--chart-1))' },
+  { gender: 'Female', count: 42, fill: 'hsl(var(--chart-2))' },
 ];

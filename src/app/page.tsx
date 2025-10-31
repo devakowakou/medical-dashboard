@@ -1,13 +1,9 @@
 import { StatCard } from '@/components/dashboard/stat-card';
 import { doctorGenderData, patientGenderData, stats } from '@/lib/data';
 import { GenderPieChart } from '@/components/dashboard/gender-pie-chart';
-import { StethoscopeIcon } from '@/components/icons/stethoscope-icon';
-import { Users } from 'lucide-react';
-import { HospitalIcon } from '@/components/icons/hospital-icon';
-import { PlusSquareIcon } from '@/components/icons/plus-square-icon';
+import { Stethoscope, Users, Hospital, PlusSquare, Globe, HeartPulse, Microscope } from 'lucide-react';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Globe, Microscope, HeartPulse } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -17,10 +13,9 @@ export default function Home() {
         value={stats.doctors.toLocaleString()}
         icon={
           <div className="rounded-md bg-blue-100 p-2">
-            <StethoscopeIcon className="size-5 text-blue-600" />
+            <Stethoscope className="size-5 text-blue-600" />
           </div>
         }
-        subtitle="155"
       />
       <StatCard
         title="Patient"
@@ -30,27 +25,24 @@ export default function Home() {
             <Users className="size-5 text-sky-600" />
           </div>
         }
-        subtitle="1,554"
       />
       <StatCard
         title="Clinic"
         value={stats.clinics.toLocaleString()}
         icon={
           <div className="rounded-md bg-yellow-100 p-2">
-            <HospitalIcon className="size-5 text-yellow-600" />
+            <Hospital className="size-5 text-yellow-600" />
           </div>
         }
-        subtitle="290"
       />
       <StatCard
         title="Specialty"
         value={stats.specialties.toLocaleString()}
         icon={
           <div className="rounded-md bg-green-100 p-2">
-            <PlusSquareIcon className="size-5 text-green-600" />
+            <PlusSquare className="size-5 text-green-600" />
           </div>
         }
-        subtitle="21"
       />
 
       <div className="sm:col-span-2 lg:col-span-2">

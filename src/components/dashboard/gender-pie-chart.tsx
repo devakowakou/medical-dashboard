@@ -25,14 +25,12 @@ export function GenderPieChart({ data }: GenderPieChartProps) {
     return acc;
   }, {} as ChartConfig);
 
-  const total = React.useMemo(() => data.reduce((acc, curr) => acc + curr.count, 0), [data]);
-
   return (
-    <div className="flex h-full flex-col">
+    <div className="flex h-full flex-col items-center">
       <div className="flex-1 pb-0">
         <ChartContainer
           config={chartConfig}
-          className="mx-auto aspect-square max-h-[250px]"
+          className="mx-auto aspect-square max-h-[200px]"
         >
           <PieChart>
             <ChartTooltip
@@ -43,7 +41,7 @@ export function GenderPieChart({ data }: GenderPieChartProps) {
               data={data}
               dataKey="count"
               nameKey="gender"
-              innerRadius={60}
+              innerRadius={50}
               strokeWidth={2}
               startAngle={90}
               endAngle={450}
@@ -52,13 +50,13 @@ export function GenderPieChart({ data }: GenderPieChartProps) {
                 <Cell key={`cell-${index}`} fill={entry.fill} />
               ))}
             </Pie>
-            <ChartLegend
-              content={<ChartLegendContent nameKey="gender" />}
-              className="-mt-4"
-            />
           </PieChart>
         </ChartContainer>
       </div>
+       <ChartLegend
+          content={<ChartLegendContent nameKey="gender" />}
+          className="pt-4"
+        />
     </div>
   );
 }

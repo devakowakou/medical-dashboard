@@ -3,8 +3,6 @@
 import ReactECharts from 'echarts-for-react';
 import * as echarts from 'echarts';
 import algeriaGeoJson from '@/lib/algeria.geo.json';
-import { useTheme } from 'next-themes';
-import { ZoomIn, ZoomOut } from 'lucide-react';
 
 echarts.registerMap('DZ', algeriaGeoJson as any);
 
@@ -79,14 +77,6 @@ const AlgeriaMapChart = () => {
           show: false,
         },
       },
-      // select: {
-      //   itemStyle: {
-      //     areaColor: '#eee',
-      //   },
-      //   label: {
-      //     show: false,
-      //   }
-      // }
     },
     series: [
       {

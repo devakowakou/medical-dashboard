@@ -128,8 +128,8 @@ const AlgeriaMapChart = () => {
           show: true,
           title: 'Zoom In',
           icon: 'path://M11 5.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0zM5.5 3v5m-2.5-2.5h5',
-          onclick: function (ec: any) {
-            ec.dispatchAction({
+          onclick: function (ec: any, api: any) {
+            api.dispatchAction({
               type: 'geoRoam',
               roamType: 'zoomIn'
             });
@@ -139,8 +139,8 @@ const AlgeriaMapChart = () => {
           show: true,
           title: 'Zoom Out',
           icon: 'path://M11 5.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0zM3 5.5h5',
-           onclick: function (ec: any) {
-            ec.dispatchAction({
+           onclick: function (ec: any, api: any) {
+            api.dispatchAction({
               type: 'geoRoam',
               roamType: 'zoomOut'
             });

@@ -34,11 +34,11 @@ body {
     --chart-5: 27 87% 67%;
     --radius: 0.5rem;
 
-    --sidebar-background: 222 39% 36%;
+    --sidebar-background: 225 35% 23%;
     --sidebar-foreground: 0 0% 98%;
     --sidebar-primary: 0 0% 98%;
     --sidebar-primary-foreground: 222 47% 11%;
-    --sidebar-accent: 222 47% 45%;
+    --sidebar-accent: 225 35% 30%;
     --sidebar-accent-foreground: 0 0% 98%;
     --sidebar-border: 222 47% 18%;
     --sidebar-ring: 217 91% 60%;
@@ -69,11 +69,11 @@ body {
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
 
-    --sidebar-background: 222 39% 36%;
+    --sidebar-background: 225 35% 23%;
     --sidebar-foreground: 0 0% 98%;
     --sidebar-primary: 0 0% 98%;
     --sidebar-primary-foreground: 222 47% 11%;
-    --sidebar-accent: 222 47% 45%;
+    --sidebar-accent: 225 35% 30%;
     --sidebar-accent-foreground: 0 0% 98%;
     --sidebar-border: 222 47% 18%;
     --sidebar-ring: 217 91% 60%;

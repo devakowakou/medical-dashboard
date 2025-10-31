@@ -26,34 +26,30 @@ export function GenderPieChart({ data }: GenderPieChartProps) {
   );
 
   return (
-    <div className="flex flex-col items-center">
-      <ChartContainer
-        config={chartConfig}
-        className="flex h-full min-h-[200px] w-full flex-col items-center justify-center p-0"
-      >
-        <PieChart width={200} height={200}>
-          <Pie
-            data={data}
-            dataKey="count"
-            nameKey="gender"
-            innerRadius={0}
-            outerRadius={80}
-            strokeWidth={2}
-            startAngle={90}
-            endAngle={450}
-          >
-            {data.map((entry, index) => (
-              <Cell key={`cell-${index}`} fill={entry.fill} />
-            ))}
-          </Pie>
-        </PieChart>
-      </ChartContainer>
-      <ChartContainer config={chartConfig} className="w-full">
+    <ChartContainer
+      config={chartConfig}
+      className="mx-auto aspect-square w-full max-w-[250px]"
+    >
+      <PieChart>
+        <Pie
+          data={data}
+          dataKey="count"
+          nameKey="gender"
+          innerRadius={0}
+          outerRadius={80}
+          strokeWidth={2}
+          startAngle={90}
+          endAngle={450}
+        >
+          {data.map((entry, index) => (
+            <Cell key={`cell-${index}`} fill={entry.fill} />
+          ))}
+        </Pie>
         <ChartLegend
-          content={<ChartLegendContent nameKey="gender" className="!justify-center" />}
-          className="-mt-4"
+          content={<ChartLegendContent nameKey="gender" />}
+          className="-translate-y-2 flex-wrap justify-center gap-x-4 gap-y-2 [&>*]:basis-auto"
         />
-      </ChartContainer>
-    </div>
+      </PieChart>
+    </ChartContainer>
   );
 }

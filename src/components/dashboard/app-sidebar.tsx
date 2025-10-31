@@ -7,6 +7,9 @@ import {
   SidebarMenu,
   SidebarMenuButton,
   SidebarMenuItem,
+  SidebarMenuSub,
+  SidebarMenuSubButton,
+  SidebarMenuSubItem,
 } from '@/components/ui/sidebar';
 import { LogoIcon } from '@/components/icons/logo';
 import {
@@ -20,6 +23,9 @@ import { SpecialtiesIcon } from '../icons/specialties-icon';
 import { CountriesIcon } from '../icons/countries-icon';
 import { UsersRolesIcon } from '../icons/users-roles-icon';
 import { PaymentsIcon } from '../icons/payments-icon';
+import { AppointmentsIcon } from '../icons/appointments-icon';
+import { PlansIcon } from '../icons/plans-icon';
+import { PushNotificationsIcon } from '../icons/push-notifications-icon';
 
 export function AppSidebar() {
   return (
@@ -36,7 +42,6 @@ export function AppSidebar() {
         <SidebarMenu>
           <SidebarMenuItem>
             <SidebarMenuButton
-              isActive
               tooltip={{
                 children: 'Overview',
               }}
@@ -47,6 +52,22 @@ export function AppSidebar() {
                 <span>Overview</span>
               </div>
               <ChevronRight className="size-4" />
+            </SidebarMenuButton>
+            <SidebarMenuSub>
+              <SidebarMenuSubItem>
+                <SidebarMenuSubButton isActive>Appointments</SidebarMenuSubButton>
+              </SidebarMenuSubItem>
+            </SidebarMenuSub>
+          </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton
+              tooltip={{
+                children: 'Appointments',
+              }}
+              isActive
+            >
+              <AppointmentsIcon />
+              <span>Appointments</span>
             </SidebarMenuButton>
           </SidebarMenuItem>
           <SidebarMenuItem>
@@ -67,16 +88,6 @@ export function AppSidebar() {
             >
               <PatientsIcon />
               <span>Patients</span>
-            </SidebarMenuButton>
-          </SidebarMenuItem>
-          <SidebarMenuItem>
-            <SidebarMenuButton
-              tooltip={{
-                children: 'Messages',
-              }}
-            >
-              <MessagesIcon />
-              <span>Messages</span>
             </SidebarMenuButton>
           </SidebarMenuItem>
           <SidebarMenuItem>
@@ -117,6 +128,36 @@ export function AppSidebar() {
             >
               <PaymentsIcon />
               <span>Payments</span>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton
+              tooltip={{
+                children: 'Plans',
+              }}
+            >
+              <PlansIcon />
+              <span>Plans</span>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton
+              tooltip={{
+                children: 'Push Notifications',
+              }}
+            >
+              <PushNotificationsIcon />
+              <span>Push Notifications</span>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton
+              tooltip={{
+                children: 'Messages',
+              }}
+            >
+              <MessagesIcon />
+              <span>Messages</span>
             </SidebarMenuButton>
           </SidebarMenuItem>
         </SidebarMenu>

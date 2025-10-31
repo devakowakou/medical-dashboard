@@ -1,120 +1,90 @@
-import { StatCard } from '@/components/dashboard/stat-card';
-import { doctorGenderData, patientGenderData, stats } from '@/lib/data';
-import { GenderPieChart } from '@/components/dashboard/gender-pie-chart';
-import { HeartPulse, Globe } from 'lucide-react';
-import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { DoctorIcon } from '@/components/icons/doctor-icon';
-import { PatientIcon } from '@/components/icons/patient-icon';
-import { ClinicIcon } from '@/components/icons/clinic-icon';
-import { SpecialtyIcon } from '@/components/icons/specialty-icon';
-import { GenderIcon } from '@/components/icons/gender-icon';
-import { AgeIcon } from '@/components/icons/age-icon';
-import { RegionIcon } from '@/components/icons/region-icon';
-import { SpecialtyIcon as SpecialtyTabIcon } from '@/components/icons/specialty-icon-2';
+import { Button } from '@/components/ui/button';
+import { Card, CardContent } from '@/components/ui/card';
+import {
+  ChevronRight,
+  Plus,
+  Search,
+  ZoomIn,
+  ZoomOut,
+} from 'lucide-react';
+import { AlgeriaMapIcon } from '@/components/icons/algeria-map-icon';
+import { LayoutGridIcon } from '@/components/icons/layout-grid-icon';
+import { MapPinIcon } from '@/components/icons/map-pin-icon';
 
 export default function Home() {
   return (
-    <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-      <StatCard
-        title="Doctor"
-        value={stats.doctors.toLocaleString()}
-        icon={
-          <div className="rounded-md bg-blue-100 p-2">
-            <DoctorIcon className="size-5 text-blue-600" />
-          </div>
-        }
-      />
-      <StatCard
-        title="Patient"
-        value={stats.patients.toLocaleString()}
-        icon={
-          <div className="rounded-md bg-sky-100 p-2">
-            <PatientIcon className="size-5 text-sky-600" />
-          </div>
-        }
-      />
-      <StatCard
-        title="Clinic"
-        value={stats.clinics.toLocaleString()}
-        icon={
-          <div className="rounded-md bg-yellow-100 p-2">
-            <ClinicIcon className="size-5 text-yellow-600" />
-          </div>
-        }
-      />
-      <StatCard
-        title="Specialty"
-        value={stats.specialties.toLocaleString()}
-        icon={
-          <div className="rounded-md bg-green-100 p-2">
-            <SpecialtyIcon className="size-5 text-green-600" />
-          </div>
-        }
-      />
-
-      <div className="sm:col-span-2 lg:col-span-2">
-        <Card className="h-full">
-          <CardHeader>
-            <CardTitle>Patients</CardTitle>
-          </CardHeader>
-          <CardContent>
-            <Tabs defaultValue="gender" className="data-[state=active]:text-primary">
-              <TabsList>
-                <TabsTrigger value="gender">
-                  <GenderIcon className="mr-2 size-4" /> Gender
-                </TabsTrigger>
-                <TabsTrigger value="age">
-                  <AgeIcon className="mr-2 size-4" /> Age
-                </TabsTrigger>
-                <TabsTrigger value="region">
-                  <RegionIcon className="mr-2 size-4" /> Region
-                </TabsTrigger>
-              </TabsList>
-              <TabsContent value="gender">
-                <GenderPieChart data={patientGenderData} />
-              </TabsContent>
-              <TabsContent value="age">
-                <GenderPieChart data={patientGenderData} />
-              </TabsContent>
-              <TabsContent value="region">
-                <GenderPieChart data={patientGenderData} />
-              </TabsContent>
-            </Tabs>
-          </CardContent>
-        </Card>
+    <div className="flex flex-col gap-6">
+      <div className="flex items-center justify-between">
+        <div className="flex items-baseline gap-2">
+          <h1 className="text-2xl font-semibold">Appointments</h1>
+          <span className="text-muted-foreground">465</span>
+        </div>
+        <div className="flex items-center gap-2">
+          <Button variant="outline" size="icon" className="h-9 w-9">
+            <LayoutGridIcon className="size-4" />
+          </Button>
+          <Button variant="outline" size="icon" className="h-9 w-9 bg-accent text-accent-foreground">
+            <MapPinIcon className="size-4" />
+          </Button>
+          <Button className="h-9 gap-1">
+            <Plus className="size-4" />
+            <span>New</span>
+          </Button>
+        </div>
       </div>
-
-      <div className="sm:col-span-2 lg:col-span-2">
-        <Card className="h-full">
-          <CardHeader>
-            <CardTitle>Doctors</CardTitle>
-          </CardHeader>
-          <CardContent>
-            <Tabs defaultValue="gender" className="data-[state=active]:text-primary">
-              <TabsList>
-                <TabsTrigger value="gender">
-                  <GenderIcon className="mr-2 size-4" /> Gender
-                </TabsTrigger>
-                <TabsTrigger value="region">
-                  <RegionIcon className="mr-2 size-4" /> Region
-                </TabsTrigger>
-                <TabsTrigger value="specialty">
-                  <SpecialtyTabIcon className="mr-2 size-4" /> Specialty
-                </TabsTrigger>
-              </TabsList>
-              <TabsContent value="gender">
-                <GenderPieChart data={doctorGenderData} />
-              </TabsContent>
-              <TabsContent value="region">
-                <GenderPieChart data={doctorGenderData} />
-              </TabsContent>
-              <TabsContent value="specialty">
-                <GenderPieChart data={doctorGenderData} />
-              </TabsContent>
-            </Tabs>
-          </CardContent>
-        </Card>
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
+        <div className="flex flex-col gap-6">
+          <div className="flex items-center justify-between">
+            <h2 className="text-xl font-medium">Algiers</h2>
+            <ChevronRight className="size-5 text-muted-foreground" />
+          </div>
+          <div>
+            <p className="text-5xl font-bold">36%</p>
+          </div>
+          <div className="flex flex-col gap-2 text-sm">
+            <p>
+              Appointments : <span className="font-semibold text-blue-500">300</span>
+            </p>
+            <p>
+              Done : <span className="font-semibold text-green-500">230</span>
+            </p>
+            <p>
+              Canceled : <span className="font-semibold text-red-500">70</span>
+            </p>
+            <p>
+              Missed : <span className="font-semibold">-</span>
+            </p>
+          </div>
+          <div>
+            <h3 className="mb-3 font-medium">Top Specialities :</h3>
+            <div className="flex flex-col gap-2">
+              <a href="#" className="text-sm text-blue-500 hover:underline">
+                Dental Care
+              </a>
+              <a href="#" className="text-sm text-blue-500 hover:underline">
+                Dermatology
+              </a>
+              <a href="#" className="text-sm text-blue-500 hover:underline">
+                Cardiology
+              </a>
+            </div>
+          </div>
+        </div>
+        <div className="relative lg:col-span-2">
+          <Card className="h-full min-h-[400px] overflow-hidden">
+            <CardContent className="p-0">
+              <AlgeriaMapIcon className="h-full w-full object-cover" />
+            </CardContent>
+          </Card>
+          <div className="absolute bottom-4 right-4 flex flex-col gap-2">
+            <Button variant="outline" size="icon" className="h-8 w-8 bg-background">
+              <ZoomIn className="size-4" />
+            </Button>
+            <Button variant="outline" size="icon" className="h-8 w-8 bg-background">
+              <ZoomOut className="size-4" />
+            </Button>
+          </div>
+        </div>
       </div>
     </div>
   );
